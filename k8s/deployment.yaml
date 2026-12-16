@@ -14,7 +14,7 @@ spec:
         app: flask-app
     spec:
       containers:
-        - name: flask-app
+        - name: devops-demo-app
           image: shubhxmpxtil/devops-demo-app:v2
           imagePullPolicy: IfNotPresent
           ports:
