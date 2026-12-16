@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: devops-demo-app
-          image: shubhxmpxtil/devops-demo-app:54cbb9e
+          image: shubhxmpxtil/devops-demo-app:55893cc
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
