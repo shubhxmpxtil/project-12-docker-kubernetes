@@ -10,7 +10,7 @@ def home():
     return jsonify({
         "message": "Welcome to Docker and Kubernetes Project!",
         "application": "DevOps Demo App",
-        "version": "1.0",
+        "version": "1.1",
         "hostname": socket.gethostname(),
         "environment": os.getenv("APP_ENV", "development")
     })
